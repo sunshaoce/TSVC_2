@@ -14,5 +14,6 @@ all:
 
 .PHONY: clean
 clean:
+	rm -rf bin/
 	$(MAKE) -C $(SRC_DIR) COMPILER=$(COMPILER) clean
 

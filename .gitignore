@@ -5,3 +5,4 @@
 *.cg
 *.opt
 bin/
+*.log
